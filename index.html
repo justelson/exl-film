@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#130f17">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="A driver takes a shortcut to Tea Valley. A short film by Elson Erick, shot inside the open world of EXL.">
+  <meta property="og:title" content="EXL — The Other Side">
+  <meta property="og:description" content="One coffee. The wrong side of the mountain.">
+  <meta property="og:image" content="https://justelson.github.io/exl-film/assets/thumbnail.jpg">
+  <meta property="og:type" content="video.other">
+  <title>The Other Side — EXL</title>
+  <link rel="icon" type="image/svg+xml" href="assets/exl.svg">
+  <link rel="preload" as="font" href="assets/FunnelDisplay.ttf" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="screen.css">
+  <script src="screen.js" defer></script>
+</head>
+<body>
+  <main class="screen" id="screen">
+    <picture class="landscape" aria-hidden="true">
+      <source media="(max-aspect-ratio: 1/1)" srcset="assets/tower.webp">
+      <img src="assets/road.webp" alt="" fetchpriority="high">
+    </picture>
+    <header>
+      <img class="logo" src="assets/exl.svg" alt="EXL" width="83" height="32">
+      <nav aria-label="Film information">
+        <button class="text" data-opens="credits">Credits</button>
+        <a class="download" href="https://github.com/justelson/exl-film/releases/download/film/EXL-The-Other-Side-4K.mp4" aria-label="Download the 4K film, 974 MB" title="Download the 4K master · 974 MB">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15.5V20h16v-4.5"/></svg>
+          <span>4K</span>
+        </a>
+      </nav>
+    </header>
+    <div class="cover">
+      <div class="title">
+        <p>A film by Elson Erick</p>
+        <h1>The Other<br>Side</h1>
+      </div>
+      <a href="film.mp4" id="start" aria-label="Play The Other Side, 2 minutes 26 seconds">
+        <span class="disc" aria-hidden="true"><svg class="track" viewBox="0 0 56 56"><circle cx="28" cy="28" r="27" pathLength="1"/></svg><svg viewBox="0 0 24 24"><path d="M6 4.7q0-1.8 1.62-.89l13.1 7.28q1.62.91 0 1.82L7.62 20.2Q6 21.1 6 19.32Z"/></svg></span>
+        <span id="verb">Play film</span><span class="duration">02:26</span>
+      </a>
+    </div>
+    <footer>
+      <button class="chapters" data-opens="chapters">
+        <span class="stack" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Scenes</span>
+      </button>
+      <p>EXL <span>×</span> GPT-6.3 Astra</p>
+    </footer>
+    <section class="player" id="stage" aria-label="The Other Side film" hidden>
+      <video id="film" controls preload="none" playsinline poster="assets/road.webp" src="film.mp4" aria-label="The Other Side with English dialogue and sound captions">
+        <a href="film.mp4">Watch the film</a>
+      </video>
+      <button class="close" aria-label="Return to the poster" id="back"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      <div id="buffer" role="status" hidden>Loading film…</div>
+    </section>
+    <div class="notice" hidden role="status" id="message">Playback interrupted. <a href="film.mp4">Open the film directly</a></div>
+  </main>
+  <dialog id="credits" aria-labelledby="about">
+    <div class="heading">
+      <h2 id="about">Credits</h2>
+      <button autofocus class="close" aria-label="Close credits"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+    <div class="credits">
+      <p class="story">“Tea Valley. Keep my coffee hot.”</p>
+      <p>Elson Erick built EXL with GPT-6.3 Astra. This film uses a capture build of the game with staged driving, camera moves, weather and impact effects made for the trailer.</p>
+      <dl>
+        <dt>World and direction</dt><dd>Elson Erick</dd>
+        <dt>Editing</dt><dd>GPT-6.3 Astra</dd>
+        <dt>Synthetic voices</dt><dd>Roger, Sarah, Harry and Callum</dd>
+        <dt>Music</dt><dd><a href="https://www.scottbuckley.com.au/library/pursuit/">Pursuit</a> by Scott Buckley, released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Edited for timing.<br><a href="https://www.scottbuckley.com.au/">www.scottbuckley.com.au</a></dd>
+        <dt>Sound</dt><dd><a href="https://soundbible.com/2125-Wind-Blowing.html">Wind Blowing</a>, <a href="https://soundbible.com/635-Wind.html">Wind</a> and <a href="https://soundbible.com/835-Pen-Clicking.html">Pen Clicking</a> by Mike Koenig. <a href="https://soundbible.com/2172-Fast-Drawing.html">Fast Drawing</a> by Daniel Simion. Edited and mixed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</dd>
+      </dl>
+      <a class="more" href="credits.txt">All sound credits <span aria-hidden="true">↗</span></a>
+      <a class="more" href="english.vtt" download>English captions <span aria-hidden="true">↓</span></a>
+    </div>
+  </dialog>
+  <dialog id="chapters" aria-labelledby="scenes">
+    <div class="heading">
+      <h2 id="scenes">Scenes</h2>
+      <button autofocus aria-label="Close scenes" class="close"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+    <ol></ol>
+  </dialog>
+  <noscript><style>button{display:none!important}</style></noscript>
+</body>
+</html>
